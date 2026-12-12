@@ -2,7 +2,7 @@
 
 <h2 align="center">Ody</h2>
 
-<p align="center"><strong>A space for work. A space for you.</strong></p>
+<p align="center"><strong>A&nbsp;space&nbsp;for&nbsp;work. A&nbsp;space&nbsp;for&nbsp;you.</strong></p>
 
 <p align="center">
   An open-source browser for macOS, built with Swift and Chromium.
@@ -10,8 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://odybrowser.com">Website</a> ·
-  <a href="https://odybrowser.github.io/ody/">Documentation</a> ·
-  <a href="https://github.com/odybrowser/ody/blob/main/CONTRIBUTING.md">Contribute</a> ·
-  <a href="https://github.com/odybrowser/ody/issues">Report&nbsp;an&nbsp;issue</a>
+  <a href="https://odybrowser.com">Website</a>&nbsp;·&nbsp;<a href="https://odybrowser.github.io/ody/">Documentation</a>
+  &emsp;
+  <a href="https://github.com/odybrowser/ody/blob/main/CONTRIBUTING.md">Contribute</a>&nbsp;·&nbsp;<a href="https://github.com/odybrowser/ody/issues">Report&nbsp;an&nbsp;issue</a>
 </p>
