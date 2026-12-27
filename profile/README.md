@@ -1,16 +1,14 @@
-<img src="https://raw.githubusercontent.com/odybrowser/.github/main/profile/ody.webp" width="100%" alt="Ody on macOS with its sidebar open and two pages of an animation notebook side by side in Split View">
+<a href="https://odybrowser.com/">
+  <img src="https://raw.githubusercontent.com/odybrowser/.github/main/profile/spaces.webp" width="100%" alt="Sail the web. Ody’s Work, Studio and Weekend Spaces beside a sailboat at sunset.">
+</a>
 
-<h2 align="center">Ody</h2>
-
-<p align="center"><strong>A&nbsp;space&nbsp;for&nbsp;work. A&nbsp;space&nbsp;for&nbsp;you.</strong></p>
-
-<p align="center">
-  An open-source browser for macOS, built with Swift and Chromium.
-  Organize your tabs into Spaces, preview links with Peek, and keep your favorite sites within reach.
+<p>
+  <strong>Your work tabs can stay open all weekend.</strong><br>
+  Swipe from Work to Weekend in Ody. Your pull requests stay put while you check the ferry times.
 </p>
 
-<p align="center">
-  <a href="https://odybrowser.com">Website</a>&nbsp;·&nbsp;<a href="https://odybrowser.github.io/ody/">Documentation</a>
+<p>
+  <strong><a href="https://github.com/odybrowser/ody/releases/latest">Download&nbsp;for&nbsp;Mac</a></strong>&nbsp;·&nbsp;<a href="https://odybrowser.com/features/">Explore&nbsp;features</a>
   &emsp;
   <a href="https://github.com/odybrowser/ody/blob/main/CONTRIBUTING.md">Contribute</a>&nbsp;·&nbsp;<a href="https://github.com/odybrowser/ody/issues">Report&nbsp;an&nbsp;issue</a>
 </p>
