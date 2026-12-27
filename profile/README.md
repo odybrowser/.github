@@ -2,7 +2,7 @@
   <a href="https://odybrowser.com/">
     <picture>
       <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/odybrowser/.github/main/profile/spaces-mobile.webp">
-      <img src="https://raw.githubusercontent.com/odybrowser/.github/main/profile/spaces.webp" width="100%" alt="Ody — Sail the web. An open-source browser inspired by Arc. Work, Studio and Weekend Spaces beside a sailboat at sunset.">
+      <img src="https://raw.githubusercontent.com/odybrowser/ody/main/.github/ody-share.png" width="100%" alt="Ody — Sail the web. An open-source browser inspired by Arc. Work, Studio and Weekend Spaces beside a sailboat at sunset.">
     </picture>
   </a>
 </p>
