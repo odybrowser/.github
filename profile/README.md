@@ -1,6 +1,8 @@
-<a href="https://odybrowser.com/">
-  <img src="https://raw.githubusercontent.com/odybrowser/.github/main/profile/spaces.webp" width="100%" alt="Sail the web. Ody’s Work, Studio and Weekend Spaces beside a sailboat at sunset.">
-</a>
+<p>
+  <a href="https://odybrowser.com/">
+    <img src="https://raw.githubusercontent.com/odybrowser/.github/main/profile/spaces.webp" width="100%" alt="Sail the web. Ody’s Work, Studio and Weekend Spaces beside a sailboat at sunset.">
+  </a>
+</p>
 
 <p>
   <strong>Your work tabs can stay open all weekend.</strong><br>
